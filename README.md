@@ -3,6 +3,8 @@
 ## Identitas Praktikan
 - **Nama:** Salihamdi Ramadhan Alhabsyi
 - **NIM:** 6304240076
+- **Nama:** Muhammad Figo
+- **NIM:** 6304240058
 
 ## Aplikasi Latihan
 - **Nama Aplikasi:** OWASP Juice Shop
