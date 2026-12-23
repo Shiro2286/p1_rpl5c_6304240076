@@ -1,0 +1,16 @@
+Hasil Eksplorasi Endpoint Read-Only OWASP Juice Shop (http://127.0.0.1:3000)
+
+GET  /rest/admin/application-version     -> HTTP 200 | application/json; charset=utf-8 | 20 bytes
+GET  /robots.txt                         -> HTTP 200 | text/plain; charset=utf-8 | 28 bytes
+GET  /rest/languages                     -> HTTP 200 | application/json; charset=utf-8 | 4215 bytes
+GET  /rest/memories                      -> HTTP 200 | application/json; charset=utf-8 | 6183 bytes
+GET  /api/Products                       -> HTTP 200 | application/json; charset=utf-8 | 16011 bytes
+GET  /api/Quantitys                      -> HTTP 200 | application/json; charset=utf-8 | 7628 bytes
+GET  /api/Deliverys                      -> HTTP 200 | application/json; charset=utf-8 | 266 bytes
+GET  /rest/products/1/reviews            -> HTTP 200 | application/json; charset=utf-8 | 395 bytes
+GET  /rest/products/search?q=juice       -> HTTP 200 | application/json; charset=utf-8 | 12518 bytes
+GET  /api/Challenges                     -> HTTP 200 | application/json; charset=utf-8 | 67661 bytes
+GET  /api-docs/                          -> HTTP 200 | text/html; charset=utf-8 | 3106 bytes
+GET  /ftp/                               -> HTTP 200 | text/html; charset=utf-8 | 12419 bytes
+GET  /metrics                            -> HTTP 200 | text/plain; version=0.0.4; charset=utf-8 | 26218 bytes
+GET  /rest/user/whoami                   -> HTTP 200 | application/json; charset=utf-8 | 11 bytes
